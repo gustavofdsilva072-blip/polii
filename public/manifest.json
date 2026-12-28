@@ -1,15 +1,15 @@
 {
-  "name": "MeuPolen ALPHA 0.0.1",
-  "short_name": "MeuApp",
+  "name": "myPoli - Agenda Visual",
+  "short_name": "myPoli",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#4f46e5",
   "icons": [
     {
-      "src": "https://flaticon.com",
+      "src": "/vite.svg",
       "sizes": "512x512",
-      "type": "image/png",
+      "type": "image/svg+xml",
       "purpose": "any maskable"
     }
   ]
